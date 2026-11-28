@@ -4,7 +4,7 @@ import { TakePhotographyImages } from "../services/photography-images";
 import { PhotoProvider, PhotoView } from "react-photo-view";
 import "react-photo-view/dist/react-photo-view.css";
 
-const ITEMS_PER_PAGE = 12;
+const ITEMS_PER_PAGE = 9;
 
 const Gallery = () => {
      const images = TakePhotographyImages();
