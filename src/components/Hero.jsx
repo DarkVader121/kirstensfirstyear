@@ -7,7 +7,7 @@ const Hero = () => {
 
     return (
         <>
-           <section className="min-h-[100vh] w-[100%] overflow-x-clip !py-0 flex flex-col justify-between relative">
+           <section className="h-auto w-[100%] overflow-x-clip !py-0 flex flex-col gap-5 relative">
                 <div>
                     <div className="grid grid-cols-3 w-full justify-between">
                         <div className="col-span-2">

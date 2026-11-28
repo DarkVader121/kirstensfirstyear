@@ -10,14 +10,14 @@ const BirthdayDetails = () => {
 
     return (
         <>
-        <section className="block min-h-[50vh]">
+        <section className="block min-h-[50vh] !pb-7">
             
-            <div className="grid grid-cols-3 mt-5">
+            <div className="grid grid-cols-3">
                 <div className="w-full flex justify-start">
                     <img
                         src={church}
                         alt=""
-                        className="ms-[-1rem] scale-[2] mt-[40px] ml-[-45px] max-h-[170px]"
+                        className="mt-[5rem] ms-[-1rem] scale-[2] ml-[-45px] max-h-[170px]"
                     />
                 </div>
                 <div className="col-span-2 flex flex-col items-end pe-5">
@@ -44,7 +44,7 @@ const BirthdayDetails = () => {
                     <img
                         src={baby}
                         alt=""
-                        className="ms-[-1rem] scale-[1.7] mt-[10px] ml-[-50px] max-h-[140px]"
+                        className="ms-[-1rem] scale-[1.7] mt-[50px] ml-[-50px] max-h-[140px]"
                     />
                 </div>
                 <div className="col-span-2 flex flex-col items-end px-5">
@@ -52,7 +52,7 @@ const BirthdayDetails = () => {
                        
                     <h3 className='text-2xl'>Birthday Celebration</h3>
                     </div>
-                    <p className='ms-[-20px] text-end'>The Privè by the Sea in  Vistamar Beach & Residential Estates</p>
+                    <p className='ms-[-50px] text-end'>The Privè by the Sea in  Vistamar Beach & Residential Estates</p>
                      <a
                         href="https://maps.app.goo.gl/hWZRCUvzURDy4P2A7"
                         target="_blank"
