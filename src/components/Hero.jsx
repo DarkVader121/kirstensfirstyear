@@ -11,18 +11,14 @@ const Hero = () => {
                 <div>
                     <div className="grid grid-cols-3 w-full justify-between">
                         <div className="col-span-2">
-                            <img
-                                src={cutoffs}
-                                alt="Cutoffs"
-                                className="bebu-topCuts h-[194px] object-cover ml-[-39px] mt-[-32px]"
-                            />
+                            
                         </div>
                         <div className="w-full flex justify-end">
-                            <img src={cross} alt="" className="w-[200px] me-[-20px]"/>
+                            <img src={cross} alt="" className="w-[150px] me-[-20px]"/>
                         </div>
                     </div>
                     <div className="container">
-                        <p className="mt-[-2rem]">Join us as we celebrate</p>
+                        <p className="mt-[-5.5rem]">Join us as we celebrate</p>
                         <h1 className="mt-5 text-5xl bebu-ribbon">Kirsten's</h1>
                         <h1 className="text-3xl">Baptism & 1st Birthday</h1>
                         <p className="mt-3 pe-5">
@@ -36,13 +32,13 @@ const Hero = () => {
                         <a href="https://forms.gle/aYVjbot6cL8jdvyX9" className="btn btn-primary mt-5">RSVP HERE</a>
                     </div>
                 </div>
-                <div className="relative">
+                <div className="relative mt-[-6rem]">
                     <img
                         src={cake}
                         alt=""
-                        className="absolute w-[150px] bottom-[-18px] left-[-12px] z-1"
+                        className="absolute w-[150px] bottom-[-12px] left-[-12px] z-1"
                     />
-                    <img src={baby} alt="" className="w-full block relative"/>
+                    <img src={baby} alt="" className="w-full block relative me-[-0.3rem]"/>
                 </div>
            </section>
       </>

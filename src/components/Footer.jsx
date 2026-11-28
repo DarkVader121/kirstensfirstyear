@@ -6,7 +6,7 @@ import bottomClouds from '../assets/images/graphics/bottom-clouds.png'
 const Footer = () => {
     return (
         <>
-            <section className='!py-0 min-h-[100vh] mt-7'>
+            <section className='!py-0'>
         
                 <div className='container'>
                     <img src={footerImage} alt="" className='mt-5' />

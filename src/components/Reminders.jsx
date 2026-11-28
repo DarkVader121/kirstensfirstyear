@@ -27,11 +27,11 @@ const Reminders = () => {
                     </h1>
                 </div>
                 
-                <div className="grid grid-cols-2 mt-10">
+                <div className="grid grid-cols-3 mt-[5rem]">
                     <div className='flex relative flex items-center'>
-                        <img src={reminder1} alt="" className='relative mt-[-57px] scale-[1.8] ml-[-40px] h-[180px]' />
+                        <img src={reminder1} alt="" className='relative mt-[-57px] scale-[1.7] ml-[-40px] h-[180px]' />
                     </div>
-                    <div className='flex flex-col justify-center ms-3'>
+                    <div className='flex flex-col col-span-2 justify-center ms-3'>
                          <h3 className="text-2xl font-semibold">
                             Baptism Attendance
                         </h3>
@@ -66,7 +66,7 @@ const Reminders = () => {
                     <div className='flex flex-col justify-center ms-3'>
                         <div className="mt-0 me-5">
                             <h3 className="text-2xl font-semibold">
-                                Party Dress Code
+                                Party Dress <br /> Code
                             </h3>
 
                             <div className="mb-2">

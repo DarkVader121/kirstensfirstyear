@@ -10,7 +10,7 @@ const BirthdayDetails = () => {
 
     return (
         <>
-        <section className="block min-h-[80vh]">
+        <section className="block min-h-[50vh]">
             
             <div className="grid grid-cols-3 mt-5">
                 <div className="w-full flex justify-start">
@@ -44,13 +44,13 @@ const BirthdayDetails = () => {
                     <img
                         src={baby}
                         alt=""
-                        className="ms-[-1rem] scale-[1.7] mt-[40px] ml-[-45px] max-h-[170px]"
+                        className="ms-[-1rem] scale-[1.7] mt-[40px] ml-[-50px] max-h-[140px]"
                     />
                 </div>
-                <div className="col-span-2 ps-5">
+                <div className="col-span-2">
                     <div className='flex items-center gap-2 ms-[-10px]'>
                         <img src={balloon} alt="" className='h-[63px] ms-[-4px]' />
-                        <h3 className='text-2xl'>Birthday <br /> Celebration</h3>
+                        <h3 className='text-2xl'>Birthday Celebration</h3>
                     </div>
                     <p className='me-1'>The Privè by the Sea in  Vistamar Beach & Residential Estates</p>
                      <a
@@ -62,7 +62,7 @@ const BirthdayDetails = () => {
                         Get Location
                     </a>
                     <div className='w-full flex justify-end'>
-                        <img src={smallCircle} alt="" className='mt-10' />
+                        <img src={smallCircle} alt="" className='mt-[-1rem]' />
                     </div>
                 </div>
             </div>

@@ -61,7 +61,7 @@ const Gallery = () => {
         <>
             <section className="!pt-0">
                 <div className="container">
-                    <h1 className="text-4xl mb-5">First Birthday Photography</h1>
+                    <h1 className="text-3xl mb-5">First Birthday Photography</h1>
                      <PhotoProvider>
                 <div className="bebu-photography grid grid-cols-3 gap-3">
                     {currentLayout.map((item, index) => {
@@ -108,7 +108,7 @@ const Gallery = () => {
 
                 <p className="text-xs">
                     Showing {totalImages === 0 ? 0 : startIndex + 1} -{" "}
-                    {Math.min(endIndex, totalImages)} of {totalImages} images
+                    {Math.min(endIndex, totalImages)} of {totalImages}
                 </p>
 
                 <div className="flex items-center justify-center gap-2">
