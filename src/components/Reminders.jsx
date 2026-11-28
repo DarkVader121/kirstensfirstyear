@@ -14,20 +14,14 @@ const Reminders = () => {
         <section className='min-h-[100vh] !py-0'>
             <div>
                 <div className='container'>
-                    <div className="flex justify-end relative">
-                        <img
-                            src={start1}
-                            alt=""
-                            className="absolute right-0 w-[123px] h-[150px]"
-                        />
-                    </div>
+                   
                 
-                    <h1 className="text-4xl mt-5">
-                        Reminders for <br /> the Big Day
+                    <h1 className="text-3xl text-center mt-5">
+                        Reminders for the Big Day
                     </h1>
                 </div>
                 
-                <div className="grid grid-cols-3 mt-[5rem]">
+                <div className="grid grid-cols-3 mt-[3rem]">
                     <div className='flex relative flex items-center'>
                         <img src={reminder1} alt="" className='relative mt-[-57px] scale-[1.7] ml-[-40px] h-[180px]' />
                     </div>
@@ -66,7 +60,7 @@ const Reminders = () => {
                     <div className='flex flex-col justify-center ms-3'>
                         <div className="mt-0 me-5">
                             <h3 className="text-2xl font-semibold">
-                                Party Dress <br /> Code
+                                Dress Code
                             </h3>
 
                             <div className="mb-2">

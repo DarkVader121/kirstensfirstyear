@@ -18,7 +18,7 @@ const Hero = () => {
                         </div>
                     </div>
                     <div className="container">
-                        <p className="mt-[-5.5rem]">Join us as we celebrate</p>
+                        <p className="mt-[-8.5rem]">Join us as we celebrate</p>
                         <h1 className="mt-5 text-5xl bebu-ribbon">Kirsten's</h1>
                         <h1 className="text-3xl">Baptism & 1st Birthday</h1>
                         <p className="mt-3 pe-5">

@@ -7,10 +7,9 @@ const Footer = () => {
     return (
         <>
             <section className='!py-0'>
-        
-                <div className='container'>
+                <div className='container text-center'>
                     <img src={footerImage} alt="" className='mt-5' />
-                    <h1 className='text-4xl mt-5'>Come Celebrate <br /> With Us</h1>
+                    <h1 className='text-3xl mt-5'>Come Celebrate With Us</h1>
                     <p>A blessed baptism, a joyful first birthday, and memories to cherish forever. We’d love to celebrate with you!</p>
                     <br />
                     <p>Your presence would mean so much to us!</p>

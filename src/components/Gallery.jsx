@@ -61,7 +61,7 @@ const Gallery = () => {
         <>
             <section className="!pt-0">
                 <div className="container">
-                    <h1 className="text-3xl mb-5">First Birthday Photography</h1>
+                    <h1 className="text-3xl mb-5 text-center">First Birthday Photography</h1>
                      <PhotoProvider>
                 <div className="bebu-photography grid grid-cols-3 gap-3">
                     {currentLayout.map((item, index) => {
