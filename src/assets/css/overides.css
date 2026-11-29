@@ -1,3 +1,11 @@
+html {
+    scroll-behavior: smooth;
+}
+
+#PhotographyTitle {
+    scroll-margin-top: 20px;
+}
+
 body{
   margin: 0;
 }

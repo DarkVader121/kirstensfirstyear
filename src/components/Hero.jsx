@@ -26,8 +26,8 @@ const Hero = () => {
                         </p>
 
                 
-                        <h1 class="text-xl mt-5">Save the Date:  </h1>
-                        <p class=""> January 22, 2027</p>
+                        <h1 className="text-xl mt-5">Save the Date:  </h1>
+                        <p className=""> January 22, 2027</p>
                         <p>Baptism at 9:00am </p>
                         <p>Birthday Party at 11am</p>
 

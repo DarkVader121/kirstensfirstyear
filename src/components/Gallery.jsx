@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { TakePhotographyImages } from "../services/photography-images";
 
 import { PhotoProvider, PhotoView } from "react-photo-view";
@@ -52,55 +52,63 @@ const Gallery = () => {
         return acc;
     }, []);
 
+    const photographyTitleRef = useRef(null);
+
     const goToPage = (page) => {
+
         if (page >= 1 && page <= totalPages) {
             setCurrentPage(page);
+
+            photographyTitleRef.current?.scrollIntoView({
+                behavior: "smooth",
+                block: "start",
+            });
         }
     };
     return (
         <>
             <section className="!pt-0">
                 <div className="container">
-                    <h1 className="text-3xl mb-5 text-center">First Birthday Photography</h1>
+                    <h1 className="text-3xl mb-5 text-center" ref={photographyTitleRef}>First Birthday Photography</h1>
                      <PhotoProvider>
-                <div className="bebu-photography grid grid-cols-3 gap-3">
-                    {currentLayout.map((item, index) => {
-                        if (item.type === "stack") {
-                            return (
-                                <div
-                                    key={item.images[0]?.id || index}
-                                    className="flex flex-col gap-3"
-                                >
-                                    {item.images.map((image) => (
-                                        <PhotoView
-                                            key={image.id}
-                                            src={image.src}
-                                        >
-                                            <img
+                    <div className="bebu-photography grid grid-cols-3 gap-3">
+                        {currentLayout.map((item, index) => {
+                            if (item.type === "stack") {
+                                return (
+                                    <div
+                                        key={item.images[0]?.id || index}
+                                        className="flex flex-col gap-3"
+                                    >
+                                        {item.images.map((image) => (
+                                            <PhotoView
+                                                key={image.id}
                                                 src={image.src}
-                                                alt={image.name}
-                                            />
-                                        </PhotoView>
-                                    ))}
-                                </div>
-                            );
-                        }
+                                            >
+                                                <img
+                                                    src={image.src}
+                                                    alt={image.name}
+                                                />
+                                            </PhotoView>
+                                        ))}
+                                    </div>
+                                );
+                            }
 
-                        return item.images.map((image) => (
-                            <PhotoView key={image.id} src={image.src}>
-                                <img
-                                    src={image.src}
-                                    alt={image.name}
-                                    className={
-                                        item.type === "wide"
-                                            ? "col-span-2"
-                                            : ""
-                                    }
-                                />
-                            </PhotoView>
-                        ));
-                    })}
-                </div>
+                            return item.images.map((image) => (
+                                <PhotoView key={image.id} src={image.src}>
+                                    <img
+                                        src={image.src}
+                                        alt={image.name}
+                                        className={
+                                            item.type === "wide"
+                                                ? "col-span-2"
+                                                : ""
+                                        }
+                                    />
+                                </PhotoView>
+                            ));
+                        })}
+                    </div>
             </PhotoProvider>
 
             {/* Pagination */}
