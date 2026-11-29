@@ -29,7 +29,9 @@ const Hero = () => {
                         <h1 class="text-xl mt-5">Save the Date:  </h1>
                         <p class=""> January 22, 2027 @ 2:00pm</p>
 
-                        <a href="https://forms.gle/aYVjbot6cL8jdvyX9" className="btn btn-primary mt-5">RSVP HERE</a>
+                        <a href="https://forms.gle/aYVjbot6cL8jdvyX9" class="btn btn-primary mt-5 relative z-5" >
+                            RSVP HERE
+                        </a>
                     </div>
                 </div>
                 <div className="relative mt-[-6rem]">
