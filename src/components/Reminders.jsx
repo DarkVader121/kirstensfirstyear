@@ -46,7 +46,7 @@ const Reminders = () => {
                 <div className="grid grid-cols-2 ">
                     <div className='flex flex-col justify-center ps-5 pe-1'>
                         <h3 className='text-2xl mt-5'>Gift Preferences</h3>
-                        <p>Your presence is already a gift! However,  if you’d like to bless Kirsten with something extra, We welcome gifts in kind or monetary gifts.</p>
+                        <p>Your presence is already a gift! However,  if you’d like to bless Kirsten with something extra, we welcome gifts in kind or monetary gifts.</p>
                     </div>
                     <div className='flex items-center relative'>
                         <img src={reminder2} alt="" className='relative h-[200px] scale-[1.2] ms-[25px] mt-7' />
