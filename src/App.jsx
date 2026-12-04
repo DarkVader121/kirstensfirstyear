@@ -49,7 +49,7 @@ if (isUnlocked) {
 
   return (
     <>
-      <section className="h-[100vh] flex flex-col justify-center items-center md:hidden">
+      {/* <section className="h-[100vh] flex flex-col justify-center items-center md:hidden">
         <div>
           <h1 className="text-5xl">Surprise</h1>
           <h2 className="text-5xl ms-6">Awaits</h2>
@@ -110,14 +110,11 @@ if (isUnlocked) {
             Unlock for Surprise
           </button>
         </form>
+      </section> */}
+    <div className="block md:hidden">
+        <Home />
+    </div>
 
-      {/* <div className="fixed bottom-5 w-full text-center flex justify-center items-center gap-2">
-        <button type="button" onClick={() => navigator.clipboard.writeText("SuperSurprise123")} class="btn bg-secondary text-white !font-normal">
-          Copy Password
-        </button>
-      </div> */}
-      </section>
-      
     <section className="hidden md:flex">
       <div className="container">
          <h1>This site is only for mobile view. Thank you.</h1>
